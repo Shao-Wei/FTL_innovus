@@ -1,0 +1,47 @@
+###################################################################
+
+# Created by write_sdc on Sun Mar  2 10:29:33 2025
+
+###################################################################
+set sdc_version 2.1
+
+set_units -time ns -resistance MOhm -capacitance fF -voltage V -current mA
+set_load -pin_load 0.05 [get_ports II6]
+set_load -pin_load 0.05 [get_ports II3]
+set_load -pin_load 0.05 [get_ports II4]
+set_load -pin_load 0.05 [get_ports II158]
+set_load -pin_load 0.05 [get_ports II155]
+set_load -pin_load 0.05 [get_ports II156]
+set_load -pin_load 0.05 [get_ports Z]
+set_load -pin_load 0.05 [get_ports II5]
+set_load -pin_load 0.05 [get_ports II157]
+set_load -pin_load 0.05 [get_ports W]
+set_max_delay 0.34  -to [get_ports II6]
+set_max_delay 0.34  -to [get_ports II3]
+set_max_delay 0.34  -to [get_ports II4]
+set_max_delay 0.34  -to [get_ports II158]
+set_max_delay 0.34  -to [get_ports II155]
+set_max_delay 0.34  -to [get_ports II156]
+set_max_delay 0.34  -to [get_ports Z]
+set_max_delay 0.34  -to [get_ports II5]
+set_max_delay 0.34  -to [get_ports II157]
+set_max_delay 0.34  -to [get_ports W]
+set_input_delay 0  [get_ports X]
+set_input_delay 0  [get_ports Clear]
+set_input_delay 0  [get_ports C_8]
+set_input_delay 0  [get_ports C_7]
+set_input_delay 0  [get_ports C_6]
+set_input_delay 0  [get_ports C_5]
+set_input_delay 0  [get_ports C_4]
+set_input_delay 0  [get_ports C_3]
+set_input_delay 0  [get_ports C_2]
+set_input_delay 0  [get_ports C_1]
+set_input_delay 0  [get_ports C_0]
+set_input_delay 0  [get_ports Y_4]
+set_input_delay 0  [get_ports Y_3]
+set_input_delay 0  [get_ports Y_2]
+set_input_delay 0  [get_ports Y_1]
+set_input_delay 0  [get_ports Y_8]
+set_input_delay 0  [get_ports Y_7]
+set_input_delay 0  [get_ports Y_6]
+set_input_delay 0  [get_ports Y_5]
